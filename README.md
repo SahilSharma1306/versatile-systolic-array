@@ -6,7 +6,7 @@ A Verilog RTL implementation of the **VERSA** (Versatile and Efficient Reconfigu
 
 | Module | File | Description |
 |---|---|---|
-| **PE** | `pe.v` | Processing Element — 8-bit MAC unit with weight-stationary dataflow |
+| **PE** | `pe.v` | Processing Element — 32-bit MAC unit with weight-stationary dataflow |
 | **Subarray** | `subarray.v` | 2×4 systolic array built from PE instances using `generate` |
 | **IPB** | `ipb.v` | Inter-subarray Partial-sum Buffer with mode-selectable bypass |
 | **VERSA Core** | `versa_core.v` | Top-level core: two subarrays joined through IPB buffers |
